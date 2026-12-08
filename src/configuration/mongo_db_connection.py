@@ -8,8 +8,8 @@ from src.logger import logging
 from src.constants import DATABASE_NAME, MONGODB_URL_KEY
 from dotenv import load_dotenv
 # Load environment variables from .env
-load_dotenv()
-mongo_db_url = os.getenv(MONGODB_URL_KEY)
+# load_dotenv()
+# mongo_db_url = os.getenv(MONGODB_URL_KEY)
 
 
 # Load the certificate authority file to avoid timeout errors when connecting to MongoDB
